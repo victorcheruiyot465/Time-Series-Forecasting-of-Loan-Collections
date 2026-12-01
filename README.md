@@ -18,3 +18,8 @@ To use real data, create `data/monthly_collections.csv` with columns `month` (da
 
 ## Cautions
 The included series is synthetic and results are illustrative, not actual collection performance. Collections can be affected by policy changes, holidays, write-offs, portfolio growth, seasonality and operational interventions. Backtest against multiple forecast origins and compare with simple benchmarks before operational use.
+
+
+## Interactive dashboard
+
+Start the local dashboard with `streamlit run app.py` after installing `requirements.txt`. The dashboard uses the existing project workflow and clearly labels sample data and model limitations.
